@@ -1,0 +1,18 @@
+[package]
+name = "neutro-switcher-browser"
+version = "2.0.0"
+edition = "2021"
+authors = ["JDK"]
+description = "Ultra-fast Native TUI Browser Switcher & URL Dispatcher for Windows"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+[build-dependencies]
+embed-resource = "3.0.11"
